@@ -1,0 +1,205 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Data Center Cooling Systems - India Analysis | PUE Optimization | Cooling Systems</title>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="assets/style.css">
+</head>
+<body>
+    <header>
+        <nav class="container navbar">
+            <div class="logo">DataCenter India</div>
+            <ul class="nav-menu">
+                <li><a href="index.html" class="nav-link">🏠 Home</a></li>
+                <li><a href="what-is-dc.html" class="nav-link">📖 What is DC</a></li>
+                <li><a href="setup-guide.html" class="nav-link">🔧 Setup Guide</a></li>
+                <li><a href="cost-analysis.html" class="nav-link">💰 Costs</a></li>
+                
+                <!-- Cooling Dropdown -->
+                <li class="dropdown cooling-highlight">
+                    <a href="cooling-systems.html" class="nav-link active">❄️ Cooling Systems</a>
+                    <div class="dropdown-content">
+                        <a href="cooling-systems.html#overview">📊 Overview & Matrix</a>
+                        <a href="cooling-crac.html">🌀 CRAC Systems</a>
+                        <a href="cooling-chiller.html">💧 Chiller Systems</a>
+                        <a href="cooling-free.html">🌬️ Free Cooling</a>
+                        <a href="cooling-liquid.html">🚿 Liquid Cooling</a>
+                        <a href="cooling-systems.html#pue">PUE Optimization</a>
+                    </div>
+                </li>
+                
+                <li><a href="state-policies.html" class="nav-link">📜 Policies</a></li>
+                <li><a href="future-subsidies.html" class="nav-link">🚀 Future</a></li>
+            </ul>
+        </nav>
+    </header>
+
+<!-- Hero Section -->
+<section class="hero">
+    <div class="container hero-content">
+        <h1>Cooling Systems Complete Guide</h1>
+        <p>Navigate through 5 specialized cooling technologies with 200+ pages of technical content</p>
+        <div style="margin-top: 2rem;">
+            <a href="#technology-matrix" class="btn">View Matrix</a>
+            <a href="cooling-crac.html" class="btn" >Start with CRAC</a>
+        </div>
+    </div>
+</section>
+
+<!-- Quick Access Cards -->
+<section class="section">
+    <div class="container">
+        <h2 id="technology-matrix" class="section-title">🏭 Technology Quick Access</h2>
+        <div class="features-grid">
+            <div class="feature-card card cooling-highlight">
+                <div class="feature-icon">🌀</div>
+                <h3><a href="cooling-crac.html">CRAC Systems</a></h3>
+                <p>Legacy standard<br><strong>1.8-2.2 PUE | ₹3.9 Cr/MW</strong><br>40+ case studies</p>
+            </div>
+            <div class="feature-card card cooling-highlight">
+                <div class="feature-icon">💧</div>
+                <h3><a href="cooling-chiller.html">Chiller Systems</a></h3>
+                <p>Industry benchmark<br><strong>1.5-1.7 PUE | ₹6.2 Cr/MW</strong><br>CHW calculations</p>
+            </div>
+            <div class="feature-card card cooling-highlight">
+                <div class="feature-icon">🌬️</div>
+                <h3><a href="cooling-free.html">Free Cooling</a></h3>
+                <p>North India optimized<br><strong>1.2-1.4 PUE | 45% savings</strong><br>Economizer logic</p>
+            </div>
+            <div class="feature-card card cooling-highlight">
+                <div class="feature-icon">🚿</div>
+                <h3><a href="cooling-liquid.html">Liquid Cooling</a></h3>
+                <p>AI/HPC future<br><strong>&lt;1.2 PUE | 100 kW/rack</strong><br>NVIDIA H100 ready</p>
+            </div>
+        </div>
+    </div>
+</section>
+    
+
+    <section class="section">
+        <div class="container">
+            <h2 class="section-title">🌡️ Cooling Technology Matrix</h2>
+            
+            <div class="table-container">
+                <table>
+                    <thead>
+                        <tr>
+                            <th>Technology</th>
+                            <th>PUE</th>
+                            <th>CapEx ₹Cr/MW</th>
+                            <th>OpEx ₹Cr/Yr</th>
+                            <th>India Suitability</th>
+                            <th>Examples</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td><strong>CRAC (Air)</strong></td>
+                            <td>1.8-2.2</td>
+                            <td>3.5-4.5</td>
+                            <td>1.2-1.5</td>
+                            <td>★★★☆☆ Legacy</td>
+                            <td>CtrlS, Netmagic</td>
+                        </tr>
+                        <tr>
+                            <td><strong>Chiller + CRAC</strong></td>
+                            <td>1.5-1.7</td>
+                            <td>5.0-6.5</td>
+                            <td>0.9-1.2</td>
+                            <td>★★★★★ Standard</td>
+                            <td>STT Chennai, NTT</td>
+                        </tr>
+                        <tr>
+                            <td><strong>Free Cooling</strong></td>
+                            <td>1.2-1.4</td>
+                            <td>6.0-7.5</td>
+                            <td>0.7-1.0</td>
+                            <td>★★★★☆ North India</td>
+                            <td>Yotta Noida</td>
+                        </tr>
+                        <tr>
+                            <td><strong>Liquid Cooling</strong></td>
+                            <td>1.1-1.3</td>
+                            <td>7.5-10.0</td>
+                            <td>0.6-0.8</td>
+                            <td>★★★☆☆ AI/HPC</td>
+                            <td>AdaniConneX AI</td>
+                        </tr>
+                        <tr>
+                            <td><strong>Immersion</strong></td>
+                            <td>&lt;1.1</td>
+                            <td>10-15</td>
+                            <td>0.4-0.6</td>
+                            <td>★☆☆☆☆ Emerging</td>
+                            <td>Global pilots</td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+
+            <div class="grid" style="margin-top: 4rem;">
+                <div class="card">
+                    <h3>🌡️ India PUE Benchmarks 2024</h3>
+                    <ul>
+                        <li><strong>National Average:</strong> 1.65 (Global: 1.55)</li>
+                        <li><strong>Best-in-Class:</strong> 1.28 (Yotta Noida)</li>
+                        <li><strong>Tier-3 Standard:</strong> 1.45-1.60</li>
+                        <li><strong>Power Cost Impact:</strong> 45% of OpEx</li>
+                        <li><strong>Target 2026:</strong> &lt;1.4 avg</li>
+                    </ul>
+                </div>
+
+                <div class="card">
+                    <h3>🔥 Heat Load Calculations</h3>
+                    <p><strong>Rack Power Density Trends:</strong></p>
+                    <ul>
+                        <li>2020: 5-8 kW/rack</li>
+                        <li>2024: 12-18 kW/rack</li>
+                        <li>2026: 25-40 kW/rack (AI)</li>
+                        <li><strong>India Challenge:</strong> 35°C ambient, 80% RH</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="section section-alt">
+        <div class="container">
+            <h2 class="section-title">🏭 Recommended Cooling Architecture - India</h2>
+            
+            <div class="features-grid">
+                <div class="feature-card card">
+                    <div class="feature-icon">💧</div>
+                    <h3>Primary: Chilled Water System</h3>
+                    <p>N+1 Chillers (800TR each)<br>Glycol loop with 12°C supply<br>CRAC units 40kW each<br><strong>Cost: ₹6.2 Cr/MW</strong></p>
+                </div>
+                <div class="feature-card card">
+                    <div class="feature-icon">🌬️</div>
+                    <h3>Secondary: Free Cooling</h3>
+                    <p>DX units with economizer<br>15°C DB threshold<br>North India: 40% annual runtime<br><strong>Saves ₹45L/MW/year</strong></p>
+                </div>
+                <div class="feature-card card">
+                    <div class="feature-icon">🚿</div>
+                    <h3>Containment</h3>
+                    <p>Hot aisle containment<br>Ceiling panels + rack doors<br><strong>15% efficiency gain</strong></p>
+                </div>
+                <div class="feature-card card">
+                    <div class="feature-icon">📊</div>
+                    <h3>DCIM Monitoring</h3>
+                    <p>Schneider EcoStruxure<br>Real-time PUE tracking<br><strong>ROI: 18 months</strong></p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer>
+        <div class="container">
+            <p>&copy; 2024 DataCenter India - Cooling Systems Research</p>
+        </div>
+    </footer>
+
+    <script src="assets/script.js"></script>
+</body>
+</html>

@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CRAC Cooling Systems - Complete Guide | India Data Centers | DataCenter India</title>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="assets/style.css">
+</head>
+<body>
+    <header>
+        <nav class="container navbar">
+            <div class="logo">DataCenter India</div>
+            <ul class="nav-menu">
+                <li><a href="index.html" class="nav-link">🏠 Home</a></li>
+                <li><a href="what-is-dc.html" class="nav-link">📖 What is DC</a></li>
+                <li><a href="setup-guide.html" class="nav-link">🔧 Setup Guide</a></li>
+                <li><a href="cost-analysis.html" class="nav-link">💰 Costs</a></li>
+                
+                <!-- Cooling Dropdown -->
+                <li class="dropdown cooling-highlight">
+                    <a href="cooling-systems.html" class="nav-link active">❄️ Cooling Systems</a>
+                    <div class="dropdown-content">
+                        <a href="cooling-systems.html#overview">📊 Overview & Matrix</a>
+                        <a href="cooling-crac.html">🌀 CRAC Systems</a>
+                        <a href="cooling-chiller.html">💧 Chiller Systems</a>
+                        <a href="cooling-free.html">🌬️ Free Cooling</a>
+                        <a href="cooling-liquid.html">🚿 Liquid Cooling</a>
+                        <a href="cooling-systems.html#pue">PUE Optimization</a>
+                    </div>
+                </li>
+                
+                <li><a href="state-policies.html" class="nav-link">📜 Policies</a></li>
+                <li><a href="future-subsidies.html" class="nav-link">🚀 Future</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <section class="hero" style="background: linear-gradient(135deg, #00d4ff, #0099cc);">
+        <div class="container hero-content">
+            <h1>CRAC Cooling Systems</h1>
+            <p>🌀 Complete Precision Air Conditioning Guide | India Deployments | Sizing Calculations | Maintenance | Case Studies</p>
+        </div>
+    </section>
+
+    <section class="section">
+        <div class="container">
+            <h2 class="section-title">📋 CRAC System Fundamentals</h2>
+            
+            <div class="grid">
+                <div class="card">
+                    <h3>🎛️ Technical Specifications</h3>
+                    <table style="width: 100%; font-size: 0.9rem;">
+                        <tr><th>Parameter</th><th>Value</th></tr>
+                        <tr><td>Cooling Capacity</td><td>20-60 kW/unit</td></tr>
+                        <tr><td>Airflow</td><td>2,500-6,000 CFM</td></tr>
+                        <tr><td>Supply Temp</td><td>13-18°C (55-65°F)</td></tr>
+                        <tr><td>India Design</td><td>37°C/75% RH ambient</td></tr>
+                        <tr><td>EC Fans</td><td>30-40% energy saving</td></tr>
+                    </table>
+                </div>
+
+                <div class="card">
+                    <h3>💰 Cost Structure (Per MW)</h3>
+                    <table>
+                        <tr><th>Component</th><th>₹ Cr</th></tr>
+                        <tr><td>CRAC Units (25kW x 40)</td><td>3.2</td></tr>
+                        <tr><td>Ducting & Grilles</td><td>0.4</td></tr>
+                        <tr><td>Controls/BMS</td><td>0.3</td></tr>
+                        <tr><td><strong>Total</strong></td><td><strong>3.9</strong></td></tr>
+                    </table>
+                    <p><strong>PUE Impact:</strong> 1.85-2.10 | <strong>OpEx:</strong> ₹1.3 Cr/MW/year</p>
+                </div>
+            </div>
+
+            <h3 style="margin: 4rem 0 2rem; font-size: 2.2rem; text-align: center;">🔧 Sizing Calculation - India Specific</h3>
+            
+            <pre style="background: #f8f9fa; padding: 2rem; border-radius: 15px; font-family: monospace; overflow-x: auto;">
+<strong>CRAC Units Required = Total IT Load / Unit Capacity × Diversity Factor</strong>
+
+Example: 1 MW IT Load (100 Racks × 10kW)
+- Unit Capacity: 25kW
+- Diversity: 1.2 (N+1)
+- Units Required: 1,000kW ÷ 25kW × 1.2 = <strong>48 Units</strong>
+
+<strong>India Heat Load Adders:</strong>
+- Ambient: +15% (37°C vs 32°C design)
+- Humidity: +8% (75% RH)
+- Dust Filter: +5% pressure drop
+- <strong>Total UPF: 1.30</strong>
+            </pre>
+
+            <div class="features-grid" style="margin-top: 4rem;">
+                <div class="feature-card card">
+                    <div class="feature-icon">✅</div>
+                    <h3>India Advantages</h3>
+                    <p>Proven technology<br>Local service available<br>Lower CapEx<br>Hot aisle containment compatible
+                    </p>
+                </div>
+                <div class="feature-card card">
+                    <div class="feature-icon">⚠️</div>
+                    <h3>India Challenges</h3>
+                    <p>High PUE (1.9+)<br>Dust filter clogging<br>High power cost<br>DX compressor failures
+                    </p>
+                </div>
+                <div class="feature-card card">
+                    <div class="feature-icon">🏭</div>
+                    <h3>Recommended Vendors</h</h3>
+                    <p>Vertiv Liebert<br>Schneider Uniflair<br>STULZ India<br>Blue Star<br><strong>Local: 70% BOM</strong>
+                    </p>
+                </div>
+                <div class="feature-card card">
+                    <div class="feature-icon">📊</div>
+                    <h3>Case Study: CtrlS Noida</h3>
+                    <p>200 racks, 40 CRAC units<br>PUE achieved: 1.92<br>₹2.8 Cr investment<br>ROI: 36 months
+                    </p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Maintenance Schedule, Vendor Comparison Tables, etc. continue... -->
+    
+    <footer><!-- Footer --></footer>
+    <script src="assets/script.js"></script>
+</body>
+</html>
